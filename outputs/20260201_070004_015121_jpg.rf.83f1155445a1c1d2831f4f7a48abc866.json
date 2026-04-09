@@ -1,0 +1,132 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      1114,
+      62,
+      1122,
+      242
+    ],
+    "confidence": 0.6095,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      1113,
+      361,
+      1121,
+      465
+    ],
+    "confidence": 0.6048,
+    "damage_type": "scratch"
+  },
+  "3": {
+    "bbox_coordinates": [
+      3045,
+      1663,
+      3066,
+      1856
+    ],
+    "confidence": 0.5818,
+    "damage_type": "scratch"
+  },
+  "4": {
+    "bbox_coordinates": [
+      1113,
+      256,
+      1120,
+      350
+    ],
+    "confidence": 0.5753,
+    "damage_type": "scratch"
+  },
+  "5": {
+    "bbox_coordinates": [
+      3031,
+      1904,
+      3054,
+      2042
+    ],
+    "confidence": 0.5708,
+    "damage_type": "texture"
+  },
+  "6": {
+    "bbox_coordinates": [
+      759,
+      2034,
+      775,
+      2091
+    ],
+    "confidence": 0.5437,
+    "damage_type": "scratch"
+  },
+  "7": {
+    "bbox_coordinates": [
+      753,
+      1842,
+      772,
+      2005
+    ],
+    "confidence": 0.5065,
+    "damage_type": "scratch"
+  },
+  "8": {
+    "bbox_coordinates": [
+      702,
+      0,
+      718,
+      213
+    ],
+    "confidence": 0.4993,
+    "damage_type": "scratch"
+  },
+  "9": {
+    "bbox_coordinates": [
+      740,
+      1387,
+      763,
+      1782
+    ],
+    "confidence": 0.498,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      761,
+      2118,
+      779,
+      2160
+    ],
+    "confidence": 0.4874,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      736,
+      1218,
+      744,
+      1291
+    ],
+    "confidence": 0.3996,
+    "damage_type": "scratch"
+  },
+  "12": {
+    "bbox_coordinates": [
+      3062,
+      1501,
+      3073,
+      1568
+    ],
+    "confidence": 0.3852,
+    "damage_type": "scratch"
+  },
+  "13": {
+    "bbox_coordinates": [
+      727,
+      909,
+      740,
+      1160
+    ],
+    "confidence": 0.3509,
+    "damage_type": "scratch"
+  }
+}

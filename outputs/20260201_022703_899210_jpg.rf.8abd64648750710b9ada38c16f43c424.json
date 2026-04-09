@@ -1,0 +1,142 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      625,
+      0,
+      638,
+      161
+    ],
+    "confidence": 0.5914,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      1078,
+      1119,
+      1091,
+      1184
+    ],
+    "confidence": 0.5854,
+    "damage_type": "scratch"
+  },
+  "3": {
+    "bbox_coordinates": [
+      1090,
+      1824,
+      1104,
+      1984
+    ],
+    "confidence": 0.5481,
+    "damage_type": "scratch"
+  },
+  "4": {
+    "bbox_coordinates": [
+      1078,
+      1217,
+      1091,
+      1289
+    ],
+    "confidence": 0.5345,
+    "damage_type": "scratch"
+  },
+  "5": {
+    "bbox_coordinates": [
+      1075,
+      777,
+      1089,
+      871
+    ],
+    "confidence": 0.5262,
+    "damage_type": "scratch"
+  },
+  "6": {
+    "bbox_coordinates": [
+      1086,
+      1655,
+      1095,
+      1777
+    ],
+    "confidence": 0.5256,
+    "damage_type": "scratch"
+  },
+  "7": {
+    "bbox_coordinates": [
+      1079,
+      1321,
+      1094,
+      1487
+    ],
+    "confidence": 0.5167,
+    "damage_type": "scratch"
+  },
+  "8": {
+    "bbox_coordinates": [
+      1075,
+      908,
+      1091,
+      1050
+    ],
+    "confidence": 0.5142,
+    "damage_type": "scratch"
+  },
+  "9": {
+    "bbox_coordinates": [
+      672,
+      1934,
+      683,
+      2116
+    ],
+    "confidence": 0.5141,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      1075,
+      0,
+      1089,
+      71
+    ],
+    "confidence": 0.509,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      1073,
+      78,
+      1090,
+      550
+    ],
+    "confidence": 0.5022,
+    "damage_type": "scratch"
+  },
+  "12": {
+    "bbox_coordinates": [
+      1072,
+      558,
+      1089,
+      718
+    ],
+    "confidence": 0.4999,
+    "damage_type": "scratch"
+  },
+  "13": {
+    "bbox_coordinates": [
+      1092,
+      1996,
+      1112,
+      2160
+    ],
+    "confidence": 0.4947,
+    "damage_type": "scratch"
+  },
+  "14": {
+    "bbox_coordinates": [
+      668,
+      1767,
+      677,
+      1885
+    ],
+    "confidence": 0.3304,
+    "damage_type": "texture"
+  }
+}

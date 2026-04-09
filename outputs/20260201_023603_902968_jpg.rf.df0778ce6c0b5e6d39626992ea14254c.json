@@ -1,0 +1,82 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      2965,
+      1288,
+      3014,
+      1905
+    ],
+    "confidence": 0.5677,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      685,
+      2085,
+      705,
+      2160
+    ],
+    "confidence": 0.5294,
+    "damage_type": "scratch"
+  },
+  "3": {
+    "bbox_coordinates": [
+      2958,
+      1919,
+      2979,
+      1974
+    ],
+    "confidence": 0.5244,
+    "damage_type": "scratch"
+  },
+  "4": {
+    "bbox_coordinates": [
+      2944,
+      2109,
+      2969,
+      2160
+    ],
+    "confidence": 0.5232,
+    "damage_type": "scratch"
+  },
+  "5": {
+    "bbox_coordinates": [
+      683,
+      1992,
+      699,
+      2031
+    ],
+    "confidence": 0.5185,
+    "damage_type": "scratch"
+  },
+  "6": {
+    "bbox_coordinates": [
+      3070,
+      0,
+      3084,
+      76
+    ],
+    "confidence": 0.5053,
+    "damage_type": "scratch"
+  },
+  "7": {
+    "bbox_coordinates": [
+      680,
+      1844,
+      694,
+      2034
+    ],
+    "confidence": 0.4022,
+    "damage_type": "texture"
+  },
+  "8": {
+    "bbox_coordinates": [
+      2999,
+      1259,
+      3014,
+      1374
+    ],
+    "confidence": 0.3493,
+    "damage_type": "texture"
+  }
+}

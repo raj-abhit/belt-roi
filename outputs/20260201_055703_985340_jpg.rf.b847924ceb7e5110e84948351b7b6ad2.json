@@ -1,0 +1,132 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      665,
+      1659,
+      694,
+      2160
+    ],
+    "confidence": 0.5969,
+    "damage_type": "texture"
+  },
+  "2": {
+    "bbox_coordinates": [
+      676,
+      2077,
+      692,
+      2160
+    ],
+    "confidence": 0.5902,
+    "damage_type": "texture"
+  },
+  "3": {
+    "bbox_coordinates": [
+      627,
+      48,
+      639,
+      214
+    ],
+    "confidence": 0.5365,
+    "damage_type": "texture"
+  },
+  "4": {
+    "bbox_coordinates": [
+      2960,
+      1327,
+      3019,
+      2151
+    ],
+    "confidence": 0.4999,
+    "damage_type": "texture"
+  },
+  "5": {
+    "bbox_coordinates": [
+      2957,
+      0,
+      3101,
+      2160
+    ],
+    "confidence": 0.4959,
+    "damage_type": "scratch"
+  },
+  "6": {
+    "bbox_coordinates": [
+      2976,
+      1753,
+      2991,
+      1894
+    ],
+    "confidence": 0.4951,
+    "damage_type": "edge_damage"
+  },
+  "7": {
+    "bbox_coordinates": [
+      3059,
+      1,
+      3096,
+      594
+    ],
+    "confidence": 0.4896,
+    "damage_type": "texture"
+  },
+  "8": {
+    "bbox_coordinates": [
+      2992,
+      1437,
+      3011,
+      1669
+    ],
+    "confidence": 0.4666,
+    "damage_type": "edge_damage"
+  },
+  "9": {
+    "bbox_coordinates": [
+      631,
+      222,
+      642,
+      463
+    ],
+    "confidence": 0.4323,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      650,
+      1007,
+      661,
+      1302
+    ],
+    "confidence": 0.3791,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      637,
+      476,
+      645,
+      676
+    ],
+    "confidence": 0.367,
+    "damage_type": "scratch"
+  },
+  "12": {
+    "bbox_coordinates": [
+      659,
+      1376,
+      666,
+      1512
+    ],
+    "confidence": 0.3642,
+    "damage_type": "scratch"
+  },
+  "13": {
+    "bbox_coordinates": [
+      662,
+      1520,
+      669,
+      1630
+    ],
+    "confidence": 0.3525,
+    "damage_type": "scratch"
+  }
+}

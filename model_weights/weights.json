@@ -1,0 +1,22 @@
+{
+  "scratch_thresh": 22.0,
+  "gradient_thresh": 120.0,
+  "scratch_min_area": 400,
+  "scratch_min_aspect": 1.4,
+  "edge_contrast_thresh": 45.0,
+  "edge_band_px": 42,
+  "edge_min_area": 600,
+  "colour_thresh": 11.0,
+  "colour_min_area": 600,
+  "texture_var_thresh": 2200.0,
+  "texture_min_area": 600,
+  "max_box_fraction": 0.05,
+  "merge_iou_thresh": 0.20,
+  "nms_iou_thresh": 0.40,
+  "min_confidence": 0.20,
+  "dog_sigmas": [
+    [1.2, 4.0],
+    [1.6, 5.5],
+    [2.5, 8.0]
+  ]
+}

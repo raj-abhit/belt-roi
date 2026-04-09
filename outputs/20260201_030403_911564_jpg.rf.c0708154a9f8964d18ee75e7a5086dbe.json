@@ -1,0 +1,132 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      642,
+      805,
+      666,
+      1320
+    ],
+    "confidence": 0.6775,
+    "damage_type": "texture"
+  },
+  "2": {
+    "bbox_coordinates": [
+      633,
+      514,
+      650,
+      672
+    ],
+    "confidence": 0.6615,
+    "damage_type": "texture"
+  },
+  "3": {
+    "bbox_coordinates": [
+      642,
+      806,
+      655,
+      994
+    ],
+    "confidence": 0.6328,
+    "damage_type": "texture"
+  },
+  "4": {
+    "bbox_coordinates": [
+      678,
+      2052,
+      692,
+      2160
+    ],
+    "confidence": 0.6006,
+    "damage_type": "texture"
+  },
+  "5": {
+    "bbox_coordinates": [
+      623,
+      139,
+      644,
+      454
+    ],
+    "confidence": 0.5805,
+    "damage_type": "texture"
+  },
+  "6": {
+    "bbox_coordinates": [
+      3053,
+      194,
+      3078,
+      590
+    ],
+    "confidence": 0.5578,
+    "damage_type": "texture"
+  },
+  "7": {
+    "bbox_coordinates": [
+      672,
+      1840,
+      688,
+      2047
+    ],
+    "confidence": 0.549,
+    "damage_type": "texture"
+  },
+  "8": {
+    "bbox_coordinates": [
+      3071,
+      0,
+      3092,
+      185
+    ],
+    "confidence": 0.5404,
+    "damage_type": "scratch"
+  },
+  "9": {
+    "bbox_coordinates": [
+      658,
+      1369,
+      680,
+      1818
+    ],
+    "confidence": 0.5202,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      620,
+      0,
+      640,
+      100
+    ],
+    "confidence": 0.5101,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      651,
+      1013,
+      659,
+      1179
+    ],
+    "confidence": 0.4737,
+    "damage_type": "edge_damage"
+  },
+  "12": {
+    "bbox_coordinates": [
+      629,
+      371,
+      641,
+      449
+    ],
+    "confidence": 0.4474,
+    "damage_type": "edge_damage"
+  },
+  "13": {
+    "bbox_coordinates": [
+      628,
+      252,
+      639,
+      366
+    ],
+    "confidence": 0.4062,
+    "damage_type": "edge_damage"
+  }
+}

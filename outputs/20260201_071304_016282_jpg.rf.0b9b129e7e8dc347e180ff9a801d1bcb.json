@@ -1,0 +1,22 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      705,
+      2083,
+      722,
+      2160
+    ],
+    "confidence": 0.6028,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      698,
+      1727,
+      710,
+      1792
+    ],
+    "confidence": 0.45,
+    "damage_type": "scratch"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      844,
+      2030,
+      854,
+      2160
+    ],
+    "confidence": 0.4652,
+    "damage_type": "scratch"
+  }
+}

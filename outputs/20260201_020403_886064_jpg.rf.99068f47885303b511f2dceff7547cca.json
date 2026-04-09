@@ -1,0 +1,42 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      2934,
+      1692,
+      2974,
+      2160
+    ],
+    "confidence": 0.5264,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      631,
+      0,
+      653,
+      481
+    ],
+    "confidence": 0.4997,
+    "damage_type": "scratch"
+  },
+  "3": {
+    "bbox_coordinates": [
+      635,
+      0,
+      645,
+      198
+    ],
+    "confidence": 0.4717,
+    "damage_type": "edge_damage"
+  },
+  "4": {
+    "bbox_coordinates": [
+      646,
+      549,
+      654,
+      666
+    ],
+    "confidence": 0.3472,
+    "damage_type": "scratch"
+  }
+}

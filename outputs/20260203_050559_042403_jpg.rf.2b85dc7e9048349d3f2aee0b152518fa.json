@@ -1,0 +1,132 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      2729,
+      1401,
+      2784,
+      1426
+    ],
+    "confidence": 0.6864,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      2414,
+      761,
+      2443,
+      810
+    ],
+    "confidence": 0.674,
+    "damage_type": "scratch"
+  },
+  "3": {
+    "bbox_coordinates": [
+      2625,
+      1193,
+      2663,
+      1250
+    ],
+    "confidence": 0.6658,
+    "damage_type": "scratch"
+  },
+  "4": {
+    "bbox_coordinates": [
+      2829,
+      1352,
+      2992,
+      1610
+    ],
+    "confidence": 0.665,
+    "damage_type": "scratch"
+  },
+  "5": {
+    "bbox_coordinates": [
+      2515,
+      639,
+      2560,
+      702
+    ],
+    "confidence": 0.6561,
+    "damage_type": "scratch"
+  },
+  "6": {
+    "bbox_coordinates": [
+      2507,
+      866,
+      2569,
+      905
+    ],
+    "confidence": 0.6548,
+    "damage_type": "scratch"
+  },
+  "7": {
+    "bbox_coordinates": [
+      2483,
+      613,
+      2525,
+      637
+    ],
+    "confidence": 0.6524,
+    "damage_type": "scratch"
+  },
+  "8": {
+    "bbox_coordinates": [
+      2468,
+      724,
+      2499,
+      768
+    ],
+    "confidence": 0.6443,
+    "damage_type": "scratch"
+  },
+  "9": {
+    "bbox_coordinates": [
+      2879,
+      1344,
+      2912,
+      1392
+    ],
+    "confidence": 0.6211,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      2553,
+      508,
+      2577,
+      560
+    ],
+    "confidence": 0.6174,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      833,
+      2011,
+      844,
+      2160
+    ],
+    "confidence": 0.6093,
+    "damage_type": "scratch"
+  },
+  "12": {
+    "bbox_coordinates": [
+      795,
+      49,
+      811,
+      312
+    ],
+    "confidence": 0.5507,
+    "damage_type": "scratch"
+  },
+  "13": {
+    "bbox_coordinates": [
+      2613,
+      820,
+      2656,
+      859
+    ],
+    "confidence": 0.3235,
+    "damage_type": "texture"
+  }
+}

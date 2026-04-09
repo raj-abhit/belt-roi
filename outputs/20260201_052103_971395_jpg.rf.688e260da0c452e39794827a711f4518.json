@@ -1,0 +1,132 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      3135,
+      6,
+      3189,
+      212
+    ],
+    "confidence": 0.8045,
+    "damage_type": "texture"
+  },
+  "2": {
+    "bbox_coordinates": [
+      3139,
+      91,
+      3183,
+      140
+    ],
+    "confidence": 0.6902,
+    "damage_type": "edge_damage"
+  },
+  "3": {
+    "bbox_coordinates": [
+      738,
+      361,
+      749,
+      590
+    ],
+    "confidence": 0.5787,
+    "damage_type": "texture"
+  },
+  "4": {
+    "bbox_coordinates": [
+      734,
+      235,
+      745,
+      300
+    ],
+    "confidence": 0.5232,
+    "damage_type": "scratch"
+  },
+  "5": {
+    "bbox_coordinates": [
+      760,
+      1194,
+      772,
+      1360
+    ],
+    "confidence": 0.5039,
+    "damage_type": "texture"
+  },
+  "6": {
+    "bbox_coordinates": [
+      779,
+      1924,
+      790,
+      2000
+    ],
+    "confidence": 0.4884,
+    "damage_type": "scratch"
+  },
+  "7": {
+    "bbox_coordinates": [
+      781,
+      2024,
+      792,
+      2115
+    ],
+    "confidence": 0.4762,
+    "damage_type": "scratch"
+  },
+  "8": {
+    "bbox_coordinates": [
+      732,
+      122,
+      743,
+      220
+    ],
+    "confidence": 0.4691,
+    "damage_type": "scratch"
+  },
+  "9": {
+    "bbox_coordinates": [
+      773,
+      1711,
+      783,
+      1775
+    ],
+    "confidence": 0.4266,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      765,
+      1367,
+      775,
+      1587
+    ],
+    "confidence": 0.4099,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      744,
+      609,
+      753,
+      757
+    ],
+    "confidence": 0.3519,
+    "damage_type": "scratch"
+  },
+  "12": {
+    "bbox_coordinates": [
+      750,
+      827,
+      757,
+      966
+    ],
+    "confidence": 0.3347,
+    "damage_type": "scratch"
+  },
+  "13": {
+    "bbox_coordinates": [
+      754,
+      978,
+      764,
+      1176
+    ],
+    "confidence": 0.3253,
+    "damage_type": "scratch"
+  }
+}

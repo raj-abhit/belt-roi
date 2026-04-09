@@ -1,0 +1,132 @@
+{
+  "1": {
+    "bbox_coordinates": [
+      698,
+      2065,
+      719,
+      2160
+    ],
+    "confidence": 0.6005,
+    "damage_type": "scratch"
+  },
+  "2": {
+    "bbox_coordinates": [
+      3007,
+      1155,
+      3021,
+      1382
+    ],
+    "confidence": 0.5732,
+    "damage_type": "scratch"
+  },
+  "3": {
+    "bbox_coordinates": [
+      2953,
+      1688,
+      2992,
+      2160
+    ],
+    "confidence": 0.5587,
+    "damage_type": "scratch"
+  },
+  "4": {
+    "bbox_coordinates": [
+      687,
+      1660,
+      710,
+      1993
+    ],
+    "confidence": 0.5154,
+    "damage_type": "texture"
+  },
+  "5": {
+    "bbox_coordinates": [
+      696,
+      2000,
+      713,
+      2040
+    ],
+    "confidence": 0.513,
+    "damage_type": "scratch"
+  },
+  "6": {
+    "bbox_coordinates": [
+      3026,
+      0,
+      3087,
+      1008
+    ],
+    "confidence": 0.5025,
+    "damage_type": "scratch"
+  },
+  "7": {
+    "bbox_coordinates": [
+      3018,
+      719,
+      3047,
+      1148
+    ],
+    "confidence": 0.4565,
+    "damage_type": "scratch"
+  },
+  "8": {
+    "bbox_coordinates": [
+      3067,
+      0,
+      3084,
+      183
+    ],
+    "confidence": 0.3962,
+    "damage_type": "texture"
+  },
+  "9": {
+    "bbox_coordinates": [
+      666,
+      847,
+      673,
+      935
+    ],
+    "confidence": 0.3957,
+    "damage_type": "scratch"
+  },
+  "10": {
+    "bbox_coordinates": [
+      675,
+      1175,
+      684,
+      1311
+    ],
+    "confidence": 0.3617,
+    "damage_type": "scratch"
+  },
+  "11": {
+    "bbox_coordinates": [
+      650,
+      229,
+      659,
+      341
+    ],
+    "confidence": 0.3615,
+    "damage_type": "scratch"
+  },
+  "12": {
+    "bbox_coordinates": [
+      654,
+      372,
+      661,
+      470
+    ],
+    "confidence": 0.352,
+    "damage_type": "scratch"
+  },
+  "13": {
+    "bbox_coordinates": [
+      669,
+      944,
+      679,
+      1167
+    ],
+    "confidence": 0.3519,
+    "damage_type": "scratch"
+  }
+}
